@@ -1,0 +1,1 @@
+Musubi • [Apache 2.0 licensed](https://github.com/ericmey/musubi/blob/main/LICENSE) • [Report a vulnerability](https://github.com/ericmey/musubi/security/advisories/new) • 結び — *to tie, to join, to bind*
