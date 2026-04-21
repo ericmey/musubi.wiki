@@ -106,7 +106,7 @@ The split keeps the core stable while adapters iterate. An adapter change is nev
 
 - It's not a chat history store. Thoughts are ephemeral; curated notes are the persistent layer.
 - It's not a multi-tenant SaaS. Namespacing is there (`<tenant>/<presence>`) but there's no billing, no per-tenant quotas, no admin UI.
-- It's not a distributed system. V2 runs single-node; if you want multi-node HA, that's post-v1.0 and will require a real ADR.
+- It's not a distributed system. Today's releases run single-node; multi-node HA is a post-1.0 design space and will require a real ADR.
 - It's not a vector store — it's a memory server *that uses* a vector store.
 
 ## Where to go next
